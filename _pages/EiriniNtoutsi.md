@@ -81,7 +81,7 @@ My approach to teaching and supervision is inspired by Nikos Kazantzakis, who be
 
 #### Professional Activities & Affiliations
 <p>My academic activities include research leadership, community service, conference and workshop organization, reviewing and editorial activities, and participation in national and international AI initiatives.</p>
-<p>Member of <b>ACM · IEEE · AAAI · IASEAI · ELLIS Society · Gesellschaft für Informatik (GI) · Hellenic Artificial Intelligence Society (EETN)</b></p>
+<p>Member of <b>ACM · IEEE · AAAI · IASEAI · <a href="https://ellis.eu/person/eirini-ntoutsi">ELLIS Society</a> · Gesellschaft für Informatik (GI) · Hellenic Artificial Intelligence Society (EETN)</b></p>
 
 <!-- #### Contact
 Prof. Dr. Eirini Ntoutsi<br>
